@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário</title>
+</head>
+<body>
+
+ <h1>Formulário</h1>
+
+ <form>
+
+ <fieldset>
+
+ <legend>Dados pessoais</legend>
+
+ <label for="nome">Nome:</label>
+ <input type="text" id="nome">
+
+ <br><br>
+
+ <label for="endereco">Endereço:</label>
+ <input type="text" id="endereco">
+
+<br><br>
+
+<label for="cidade">Cidade:</label>
+<input type="text" id="cidade">
+
+<br><br>
+
+ <label for="estado">Estado:</label>
+
+ <select id="estado">
+ <option value="sp">São Paulo</option>
+ <option value="rj">Rio de Janeiro</option>
+ <option value="mg">Minas Gerais</option>
+ <option value="pr">Paraná</option>
+ </select>
+
+ </fieldset>
+
+ <br>
+
+ <fieldset>
+
+ <legend>Dados profissionais</legend>
+
+ <p>Natureza do Cargo:</p>
+
+ <input type="radio" id="gerencia" name="cargo">
+ <label for="gerencia">Gerência</label>
+
+ <input type="radio" id="financeiro" name="cargo">
+ <label for="financeiro">Financeiro</label>
+
+ <input type="radio" id="recepcao" name="cargo">
+ <label for="recepcao">Recepção</label>
+
+ <input type="radio" id="administrativo" name="cargo">
+ <label for="administrativo">Administrativo</label>
+
+ <input type="radio" id="juridico" name="cargo">
+ <label for="juridico">Jurídico</label>
+
+ <p>Área de interesse:</p>
+
+ <input type="checkbox" id="computacao">
+ <label for="computacao">Computação</label>
+
+ <input type="checkbox" id="biologia">
+ <label for="biologia">Biologia</label>
+
+ <input type="checkbox" id="ambiente">
+ <label for="ambiente">Meio Ambiente</label>
+
+ <input type="checkbox" id="engenharia">
+ <label for="engenharia">Engenharia</label>
+
+ <input type="checkbox" id="historia">
+ <label for="historia">História</label>
+
+ <br><br>
+
+ <label for="curriculo">Mini-currículo:</label>
+ <br>
+
+ <textarea id="curriculo" rows="6" cols="40"></textarea>
+        
+ </fieldset>
+
+ <br>
+ <input type="submit" value="Enviar">
+ <input type="reset" value="Limpar">
+
+ <br><br>
+
+  <a href="página1.html">Voltar para Página 1</a>
+
+</form>
+
+</body>
+</html>
